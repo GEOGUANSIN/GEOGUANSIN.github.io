@@ -217,6 +217,8 @@ p { margin: 0 0 12px; }
   font-size: 14px;
 }
 
+.papers-label { margin: 22px 0 0; }
+
 footer.colophon {
   margin-top: 12px;
   padding-top: 18px;
