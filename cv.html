@@ -43,7 +43,7 @@
     </div>
     <ul>
       <li>2026 年 10 月底结束与 Autel 的合同后独立研究。文稿<a href="entitle/cn/">《“超级智能”之名：这对我们意味着什么？》</a>（<a href="https://philpapers.org/rec/GUAWIM-2">PhilPapers</a>），2026 年 11 月。</li>
-      <li>可审计的物理智能体 Harness：称号要能被测试，而不是只被宣布。</li>
+      <li>可审计的物理智能体 Harness：称号要能被测试，而不是只被宣布。测的是一个技能在真实任务里有没有被用上、能不能自己把事做完、做完之后是不是比上次更好。</li>
     </ul>
 
     <div class="job">
@@ -56,6 +56,8 @@
       <li>评测覆盖 17 项能力 × L1–L4，以及约 410 个节点的业务变量树。评分器嵌在运行时中，边跑边测。仿真与真机共用同一套环境接口。</li>
       <li>巡检数据约 2 万张图、9 万条标注。仿真场景 1000 个以上。</li>
       <li>自研高速推理模型加上 simnorm-harness（基于 simplified NormCode），跑通 SWE-bench Verified：500 题，官方判分 44%，用来服务巡检 agent。</li>
+      <li>设计 RSI Index。Avant 需要它来度量技能：在真实任务里有没有被用上、能不能自己做完、做完是否比上次更好。分数是研究、开发、FDE 三个域上 Adoption × Autonomy × Improvement 的平均。</li>
+      <li>巡检处置是 RSI 打分并用来提升技能的任务。技能读现场、判断异常、给出处置；人采纳结果，并让它独立走完步骤。Adoption 是结果进了实际处置，Autonomy 是它自己完成判断和动作，Improvement 是下一轮更准、更少返工。同一套任务反复跑，下一版对着三项里低的地方改。RSI 上升，就是更被采纳、更能独立完成，而且一次比一次更好地做完巡检处置。</li>
     </ul>
 <div class="pub"><b>0</b><div><a href="https://arxiv.org/abs/2610.14647">Can Synthetic UAV Benchmarks Be Trusted? Real-Synthetic Validation for UAV Model Selection</a>。arXiv，2026。通讯作者。</div></div>
 
