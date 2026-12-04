@@ -41,7 +41,7 @@
           <p class="kicker">2026.10– · 深圳 / 佛山 / 广州</p>
           <h2>独立研究者</h2>
           <p>2026 年 10 月底结束与 Autel 的合同后，在深圳、佛山、广州独立研究。当前文稿是 <a href="entitle/cn/">《“超级智能”之名：这对我们意味着什么？》</a>（<a href="https://philpapers.org/rec/GUAWIM-2">PhilPapers</a>），2026 年 11 月。问题是：把人工智能称作超级智能，对我们意味着什么；智能如何被归因，一个系统凭什么获得这个称号。</p>
-          <p>技术上对应可审计的物理智能体 Harness：称号要能被测试，而不是只被宣布。测的是一个技能在真实任务里有没有被用上、能不能自己把事做完、做完之后是不是比上次更好。并任 AAAI-27 AIA Senior Program Committee。</p>
+          <p>技术上对应可审计的物理智能体 Harness：称号要能被测试，而不是只被宣布。并任 AAAI-27 AIA Senior Program Committee。</p>
         </section>
 
         <section>
@@ -49,7 +49,7 @@
           <h2>AvantRobotics，Autel 子公司</h2>
           <p>在基础大模型部任基础智能体研究员，注册名深圳市道和通泰机器人有限公司。本人在深圳总部。与 Autel 的合同于 2026 年 10 月底结束。带领约 8 人，从 0 搭建无人机、自动驾驶与自动巡检的评测和运行时：测哪项能力、到哪一级，仿真与真机共用同一套环境接口。</p>
           <p>评测覆盖 17 项能力 × L1–L4，以及约 410 个节点的业务变量树。巡检数据约 2 万张图、9 万条标注。仿真场景 1000 个以上。自研高速推理模型加上 simnorm-harness（基于 simplified NormCode），跑通 SWE-bench Verified：500 题，官方判分 44%，用来服务巡检 agent。</p>
-          <p>Avant 需要 RSI。我设计了 RSI Index，用来度量这类工作：一个技能在真实任务里有没有被用上、能不能自己把事做完、做完之后是不是比上次更好。分数是研究、开发、FDE 三个域上 Adoption × Autonomy × Improvement 的平均。巡检处置是它要打分的任务。技能读现场、判断异常、给出处置；人采纳结果，并让它独立走完该走的步骤。Adoption 是结果进了实际处置，Autonomy 是它自己完成判断和动作而不是人逐步代做，Improvement 是下一轮巡检比上一轮更准、更少返工。三项都高，RSI 才高。只是会跑，或只是人在用，分数起不来。RSI 用来提升技能：同一套巡检处置反复跑，留下可复核的结果，下一版对着这三项里低的地方改。RSI 上升，就是这个技能更被采纳、更能独立完成，而且一次比一次更好地做完巡检处置。</p>
+          <p>Avant 需要 RSI。我设计了 RSI Index，看一个技能在真实任务里有没有被用上、能不能自己做完、是不是比上次更好。分数是研究、开发、FDE 上 Adoption × Autonomy × Improvement 的平均。它给巡检处置打分，并用来提升技能。</p>
           <p class="note papers-label">论文</p>
           <a class="paper" href="https://arxiv.org/abs/2610.14647">
             <div class="cites">0<small>引用</small></div>
