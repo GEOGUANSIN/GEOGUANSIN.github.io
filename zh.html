@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=3">
 </head>
 <body>
   <nav class="site-nav" aria-label="主导航">
@@ -32,243 +32,221 @@
     </div>
   </nav>
 
-  <header class="hero-band">
-    <div class="hero-inner">
-      <div class="hero-grid">
+  <div class="wrap">
+    <div class="layout">
+      <aside class="identity">
         <img class="portrait" src="portrait.jpg" alt="关心 Xin Guan">
-        <div>
-          <p class="alt-name">Xin Guan</p>
-          <h1 class="zh">关心</h1>
-          <p class="lede">独立研究者。做可审计的物理智能体 Harness：过程要能被表达、审计和沟通。</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="entitle/cn/">阅读文稿</a>
-            <a class="btn btn-secondary" href="cv.html">查看简历</a>
-            <a class="btn btn-secondary" href="xin-guan-cv-zh.pdf" download="关心-简历.pdf">下载 PDF</a>
-          </div>
-          <ul class="links">
-            <li><a href="https://scholar.google.com/citations?user=2NPHPwgAAAAJ&hl=zh-CN">Google Scholar</a></li>
-            <li><a href="https://orcid.org/0000-0003-1670-4937">ORCID 0000-0003-1670-4937</a></li>
-            <li><a href="https://philpeople.org/profiles/xin-guan">PhilPeople</a></li>
-            <li><a href="https://github.com/GuanXin-PsylensAi">GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/xin-guan-90476b1ba/">LinkedIn</a></li>
-            <li><a href="mailto:garguan2001@outlook.com">garguan2001@outlook.com</a></li>
-          </ul>
+        <p class="alt-name">Xin Guan</p>
+        <h1 class="zh">关心</h1>
+        <p class="lede">独立研究者。做可审计的物理智能体 Harness：过程要能被表达、审计和沟通。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="entitle/cn/">阅读文稿</a>
+          <a class="btn btn-secondary" href="cv.html">简历</a>
+          <a class="btn btn-secondary" href="xin-guan-cv-zh.pdf" download="关心-简历.pdf">PDF</a>
         </div>
-      </div>
-
-      <div class="stats">
-        <div class="stats-left">
+        <ul class="links">
+          <li><a href="https://scholar.google.com/citations?user=2NPHPwgAAAAJ&hl=zh-CN">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0003-1670-4937">ORCID 0000-0003-1670-4937</a></li>
+          <li><a href="https://philpeople.org/profiles/xin-guan">PhilPeople</a></li>
+          <li><a href="https://github.com/GuanXin-PsylensAi">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/xin-guan-90476b1ba/">LinkedIn</a></li>
+          <li><a href="mailto:garguan2001@outlook.com">garguan2001@outlook.com</a></li>
+        </ul>
+        <div class="stats">
           <span class="stats-kicker">引用数据</span>
           <strong>313 次引用 · h-index 7 · i10 5</strong>
+          <span>Google Scholar，2026 年 12 月 3 日。引用均在 2021 年之后。</span>
         </div>
-        <span class="stats-meta">Google Scholar，2026 年 12 月 3 日。引用均在 2021 年之后。</span>
-      </div>
+      </aside>
+
+      <main>
+        <section>
+          <p class="kicker">2026.11– · 深圳 / 佛山 / 广州</p>
+          <h2>独立研究者</h2>
+          <p>当前关注点是 <a href="entitle/cn/">《“超级智能”之名：这对我们意味着什么？》</a>（<a href="https://philpapers.org/rec/GUAWIM-2">PhilPapers</a>），2026 年 11 月。问题是：把人工智能称作超级智能，对我们意味着什么；智能如何被归因，一个系统凭什么获得这个称号。</p>
+          <p>技术上在继续研究可审计的物理智能体 Harness：过程要能被表达、审计和沟通。并任 AAAI-27 AIA Senior Program Committee。</p>
+        </section>
+
+        <section>
+          <p class="kicker">2026.03–2026.11 · 深圳总部</p>
+          <h2>AvantRobotics，Autel 子公司</h2>
+          <p>在基础大模型部任基础智能体研究员，注册名深圳市道和通泰机器人有限公司。本人在深圳总部。与 Autel 的合同在 2026 年 10 月最后几天结束。带领约 8 人，从 0 搭建无人机、自动驾驶与自动巡检的评测和运行时：测哪项能力、到哪一级，仿真与真机共用同一套环境接口。</p>
+          <p>评测覆盖 17 项能力 × L1–L4，以及约 410 个节点的业务变量树。巡检数据约 2 万张图、9 万条标注。仿真场景 1000 个以上。自研高速推理模型加上 simnorm-harness（基于 simplified NormCode），跑通 SWE-bench Verified：500 题，官方判分 44%，用来服务巡检 agent。</p>
+          <p>Avant 需要 RSI，主要用来提升研发效率。我设计了 RSI Index：看一个技能在真实任务里有没有被用上、能不能自己做完、是不是比上次更好。分数是研究、开发、FDE 上 Adoption × Autonomy × Improvement 的平均。它给巡检处置打分。</p>
+          <p class="papers-label">论文</p>
+          <a class="paper" href="https://arxiv.org/abs/2610.14647">
+            <div class="cites">0<small>引用</small></div>
+            <div>
+              <div class="paper-title">Can Synthetic UAV Benchmarks Be Trusted? Real-Synthetic Validation for UAV Model Selection</div>
+              <span class="meta">arXiv 2026 · 通讯作者</span>
+            </div>
+          </a>
+        </section>
+
+        <section>
+          <p class="kicker">2025.08–2026.03 · 广州</p>
+          <h2><a href="https://psylensai.cn/">Psylens.AI</a> 创始人</h2>
+          <p>广州心境智科技工作室，入驻粤港澳青创基地。设计 NormCode，一种把每一步输入隔离开的半形式语言，使大模型工作流可以被审计。编译器把概率推理和确定性数据流分开。包括运行时、可视化调试和已部署的工作流。</p>
+          <p class="papers-label">论文</p>
+          <a class="paper" href="https://arxiv.org/abs/2512.10563">
+            <div class="cites">1<small>引用</small></div>
+            <div>
+              <div class="paper-title">NormCode: A Semi-Formal Language for Auditable AI Planning</div>
+              <span class="meta">arXiv 2025 · 一作</span>
+            </div>
+          </a>
+          <a class="paper" href="https://arxiv.org/abs/2603.13443">
+            <div class="cites">0<small>引用</small></div>
+            <div>
+              <div class="paper-title">NormCode Canvas: Making LLM Agentic Workflows Development Sustainable via Case-Based Reasoning</div>
+              <span class="meta">arXiv 2026 · 一作</span>
+            </div>
+          </a>
+        </section>
+
+        <section>
+          <p class="kicker">2024.05–2025.09 · 伦敦</p>
+          <h2>Holistic AI 研究工程师</h2>
+          <p>为大模型与智能体系统做安全审计和风险评估，客户包括联合利华、普华永道、米其林等。SAGED 一作，COLING 2025 口头报告，合作者来自 Stanford、UCL 和 UC Berkeley。</p>
+          <p class="papers-label">论文</p>
+          <a class="paper" href="https://aclanthology.org/2025.naacl-industry.79/">
+            <div class="cites">107<small>引用</small></div>
+            <div>
+              <div class="paper-title">HyPA-RAG: A Hybrid Parameter Adaptive Retrieval-Augmented Generation System for AI Legal and Policy Applications</div>
+              <span class="meta">NAACL 2025 Industry Track · 共同作者</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2024.findings-emnlp.184/">
+            <div class="cites">84<small>引用</small></div>
+            <div>
+              <div class="paper-title">JobFair: A Framework for Benchmarking Gender Hiring Bias in Large Language Models</div>
+              <span class="meta">EMNLP 2024 Findings · 共同作者。论文署名同时有长期人工智能中心。</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2025.ijcnlp-long.8/">
+            <div class="cites">47<small>引用</small></div>
+            <div>
+              <div class="paper-title">Bias Amplification: Large Language Models as Increasingly Biased Media</div>
+              <span class="meta">IJCNLP-AACL 2025 · 共同作者</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2025.coling-main.202/">
+            <div class="cites">19<small>引用</small></div>
+            <div>
+              <div class="paper-title">SAGED: A Holistic Bias-Benchmarking Pipeline for Language Models with Customisable Fairness Calibration</div>
+              <span class="meta">COLING 2025 口头报告 · 一作</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2025.findings-naacl.265/">
+            <div class="cites">9<small>引用</small></div>
+            <div>
+              <div class="paper-title">From Text to Emoji: How PEFT-Driven Personality Manipulation Unleashes the Emoji Potential in LLMs</div>
+              <span class="meta">NAACL 2025 Findings · 共同作者</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2025.acl-srw.40/">
+            <div class="cites">8<small>引用</small></div>
+            <div>
+              <div class="paper-title">LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries</div>
+              <span class="meta">ACL 2025 Student Research Workshop · 共同作者</span>
+            </div>
+          </a>
+          <a class="paper" href="https://arxiv.org/abs/2410.11059">
+            <div class="cites">7<small>引用</small></div>
+            <div>
+              <div class="paper-title">Assessing Bias in Metric Models for LLM Open-Ended Generation Bias Benchmarks</div>
+              <span class="meta">NeurIPS 2024 EvalEval Workshop · 共同作者</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2025.findings-ijcnlp.1/">
+            <div class="cites">2<small>引用</small></div>
+            <div>
+              <div class="paper-title">MPF: Aligning and Debiasing Language Models post Deployment via Multi-Perspective Fusion</div>
+              <span class="meta">IJCNLP-AACL 2025 Findings · 共同一作。另为 ICML 2025 Actionable Interpretability workshop poster。</span>
+            </div>
+          </a>
+        </section>
+
+        <section>
+          <p class="kicker">2023.09– · 远程</p>
+          <h2>长期人工智能中心研究伙伴</h2>
+          <p>中科院自动化所曾毅组，在北京。本人一直远程参与。AGILE Index 核心成员。2024 年版评估 14 国；2025 年版评估 40 国，4 个支柱、17 个维度、43 项指标。两版都在 arXiv 的 CoRR（cs.CY）。2024 年报告获《中国日报》、CCTV 报道。</p>
+          <p class="papers-label">论文</p>
+          <a class="paper" href="https://arxiv.org/abs/2507.11546">
+            <div class="cites">*<small>合并</small></div>
+            <div>
+              <div class="paper-title">AI Governance InternationaL Evaluation Index (AGILE Index) 2025</div>
+              <span class="meta">arXiv:2507.11546，CoRR（cs.CY）· 40 国 · 共同作者。Scholar 没有单独计数，2024 年版带星号的 29 可能包含这一版。</span>
+            </div>
+          </a>
+          <a class="paper" href="https://arxiv.org/abs/2502.15859">
+            <div class="cites">29<small>引用</small></div>
+            <div>
+              <div class="paper-title">AI Governance InternationaL Evaluation Index (AGILE Index) 2024</div>
+              <span class="meta">arXiv:2502.15859，CoRR（cs.CY）· 14 国 · 核心成员。Scholar 的 29 带星号，可能把 2025 年版并了进去。</span>
+            </div>
+          </a>
+          <a class="paper" href="https://doi.org/10.1007/978-3-032-11814-1_5">
+            <div class="cites">0<small>引用</small></div>
+            <div>
+              <div class="paper-title">Rethinking the Red Lines Against AI Existential Risks</div>
+              <span class="meta">《The Artificial Intelligence Revolution》，Springer，2026，第 109–128 页 · 与曾毅共同一作</span>
+            </div>
+          </a>
+        </section>
+
+        <section>
+          <p class="kicker">2021.08–2021.12 · 伦敦</p>
+          <h2>中国工商银行（伦敦）· IT 研究实习生</h2>
+          <p>研究全球法人实体识别系统、风险发现机制与银行信息技术策略。</p>
+        </section>
+
+        <section>
+          <p class="kicker">教育</p>
+          <div class="role">
+            <div class="when">2019–2023<br>牛津</div>
+            <div>
+              <h3>牛津大学数学与哲学</h3>
+              <p>MMathPhil，Distinction，2022–2023。BA，2019–2022。Corpus Christi 学院。学院奖学金（2019–2020）。</p>
+            </div>
+          </div>
+          <p class="papers-label">牛津论文，2023，独作</p>
+          <a class="paper" href="https://philarchive.org/rec/GUAIAI">
+            <div class="cites">0<small>引用</small></div>
+            <div>
+              <div class="paper-title">Is AI intelligent because of its instrumental rationality?</div>
+              <span class="meta">MMathPhil 哲学毕业论文 · 独作</span>
+            </div>
+          </a>
+          <a class="paper" href="https://philarchive.org/rec/GUAIMR-2">
+            <div class="cites">0<small>引用</small></div>
+            <div>
+              <div class="paper-title">Is moral relativism a good explanation of the existence of widespread moral disagreement?</div>
+              <span class="meta">牛津扩展论文 · 独作</span>
+            </div>
+          </a>
+          <a class="paper" href="https://philarchive.org/rec/GUAACA-4">
+            <div class="cites">0<small>引用</small></div>
+            <div>
+              <div class="paper-title">Are current AIs moral agents?</div>
+              <span class="meta">牛津扩展论文 · 独作</span>
+            </div>
+          </a>
+          <div class="role">
+            <div class="when">2018</div>
+            <div>
+              <h3>英国物理奥林匹克一轮 Top Gold</h3>
+              <p>BPhO Round 1，高中。Top Gold 是一轮的最高奖项。</p>
+            </div>
+          </div>
+        </section>
+
+        <footer class="colophon">
+          中文、粤语、英文（IELTS 8，2018）。日语，JLPT N3。
+          引用数取自 Google Scholar，2026 年 12 月 3 日。Scholar 上 MPF 目前记在 ICML 2025 workshop，正式出版是 IJCNLP-AACL 2025 Findings。
+        </footer>
+      </main>
     </div>
-  </header>
-
-  <div class="page-body">
-    <aside class="section-rail" aria-label="目录">
-      <p class="rail-title">目录</p>
-      <ul>
-        <li><a href="#independent">独立研究者</a></li>
-        <li><a href="#avant">AvantRobotics</a></li>
-        <li><a href="#psylens">Psylens.AI</a></li>
-        <li><a href="#holistic">Holistic AI</a></li>
-        <li><a href="#clai">长期人工智能中心</a></li>
-        <li><a href="#icbc">中国工商银行（伦敦）</a></li>
-        <li><a href="#education">教育</a></li>
-      </ul>
-    </aside>
-
-    <main>
-      <section id="independent" class="featured">
-        <p class="kicker">2026.11– · 深圳 / 佛山 / 广州</p>
-        <h2>独立研究者</h2>
-        <p>当前关注点是 <a href="entitle/cn/">《“超级智能”之名：这对我们意味着什么？》</a>（<a href="https://philpapers.org/rec/GUAWIM-2">PhilPapers</a>），2026 年 11 月。问题是：把人工智能称作超级智能，对我们意味着什么；智能如何被归因，一个系统凭什么获得这个称号。</p>
-        <p>技术上在继续研究可审计的物理智能体 Harness：过程要能被表达、审计和沟通。并任 AAAI-27 AIA Senior Program Committee。</p>
-      </section>
-
-      <section id="avant">
-        <p class="kicker">2026.03–2026.11 · 深圳总部</p>
-        <h2>AvantRobotics，Autel 子公司</h2>
-        <p>在基础大模型部任基础智能体研究员，注册名深圳市道和通泰机器人有限公司。本人在深圳总部。与 Autel 的合同在 2026 年 10 月最后几天结束。带领约 8 人，从 0 搭建无人机、自动驾驶与自动巡检的评测和运行时：测哪项能力、到哪一级，仿真与真机共用同一套环境接口。</p>
-        <p>评测覆盖 17 项能力 × L1–L4，以及约 410 个节点的业务变量树。巡检数据约 2 万张图、9 万条标注。仿真场景 1000 个以上。自研高速推理模型加上 simnorm-harness（基于 simplified NormCode），跑通 SWE-bench Verified：500 题，官方判分 44%，用来服务巡检 agent。</p>
-        <p>Avant 需要 RSI，主要用来提升研发效率。我设计了 RSI Index：看一个技能在真实任务里有没有被用上、能不能自己做完、是不是比上次更好。分数是研究、开发、FDE 上 Adoption × Autonomy × Improvement 的平均。它给巡检处置打分。</p>
-        <p class="papers-label">论文</p>
-        <a class="paper" href="https://arxiv.org/abs/2610.14647">
-          <div class="cites">0<small>引用</small></div>
-          <div>
-            <div class="paper-title">Can Synthetic UAV Benchmarks Be Trusted? Real-Synthetic Validation for UAV Model Selection</div>
-            <span class="meta">arXiv 2026 · 通讯作者</span>
-          </div>
-        </a>
-      </section>
-
-      <section id="psylens">
-        <p class="kicker">2025.08–2026.03 · 广州</p>
-        <h2><a href="https://psylensai.cn/">Psylens.AI</a> 创始人</h2>
-        <p>广州心境智科技工作室，入驻粤港澳青创基地。设计 NormCode，一种把每一步输入隔离开的半形式语言，使大模型工作流可以被审计。编译器把概率推理和确定性数据流分开。包括运行时、可视化调试和已部署的工作流。</p>
-        <p class="papers-label">论文</p>
-        <a class="paper" href="https://arxiv.org/abs/2512.10563">
-          <div class="cites">1<small>引用</small></div>
-          <div>
-            <div class="paper-title">NormCode: A Semi-Formal Language for Auditable AI Planning</div>
-            <span class="meta">arXiv 2025 · 一作</span>
-          </div>
-        </a>
-        <a class="paper" href="https://arxiv.org/abs/2603.13443">
-          <div class="cites">0<small>引用</small></div>
-          <div>
-            <div class="paper-title">NormCode Canvas: Making LLM Agentic Workflows Development Sustainable via Case-Based Reasoning</div>
-            <span class="meta">arXiv 2026 · 一作</span>
-          </div>
-        </a>
-      </section>
-
-      <section id="holistic">
-        <p class="kicker">2024.05–2025.09 · 伦敦</p>
-        <h2>Holistic AI 研究工程师</h2>
-        <p>为大模型与智能体系统做安全审计和风险评估，客户包括联合利华、普华永道、米其林等。SAGED 一作，COLING 2025 口头报告，合作者来自 Stanford、UCL 和 UC Berkeley。</p>
-        <p class="papers-label">论文</p>
-        <a class="paper" href="https://aclanthology.org/2025.naacl-industry.79/">
-          <div class="cites">107<small>引用</small></div>
-          <div>
-            <div class="paper-title">HyPA-RAG: A Hybrid Parameter Adaptive Retrieval-Augmented Generation System for AI Legal and Policy Applications</div>
-            <span class="meta">NAACL 2025 Industry Track · 共同作者</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2024.findings-emnlp.184/">
-          <div class="cites">84<small>引用</small></div>
-          <div>
-            <div class="paper-title">JobFair: A Framework for Benchmarking Gender Hiring Bias in Large Language Models</div>
-            <span class="meta">EMNLP 2024 Findings · 共同作者。论文署名同时有长期人工智能中心。</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2025.ijcnlp-long.8/">
-          <div class="cites">47<small>引用</small></div>
-          <div>
-            <div class="paper-title">Bias Amplification: Large Language Models as Increasingly Biased Media</div>
-            <span class="meta">IJCNLP-AACL 2025 · 共同作者</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2025.coling-main.202/">
-          <div class="cites">19<small>引用</small></div>
-          <div>
-            <div class="paper-title">SAGED: A Holistic Bias-Benchmarking Pipeline for Language Models with Customisable Fairness Calibration</div>
-            <span class="meta">COLING 2025 口头报告 · 一作</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2025.findings-naacl.265/">
-          <div class="cites">9<small>引用</small></div>
-          <div>
-            <div class="paper-title">From Text to Emoji: How PEFT-Driven Personality Manipulation Unleashes the Emoji Potential in LLMs</div>
-            <span class="meta">NAACL 2025 Findings · 共同作者</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2025.acl-srw.40/">
-          <div class="cites">8<small>引用</small></div>
-          <div>
-            <div class="paper-title">LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries</div>
-            <span class="meta">ACL 2025 Student Research Workshop · 共同作者</span>
-          </div>
-        </a>
-        <a class="paper" href="https://arxiv.org/abs/2410.11059">
-          <div class="cites">7<small>引用</small></div>
-          <div>
-            <div class="paper-title">Assessing Bias in Metric Models for LLM Open-Ended Generation Bias Benchmarks</div>
-            <span class="meta">NeurIPS 2024 EvalEval Workshop · 共同作者</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2025.findings-ijcnlp.1/">
-          <div class="cites">2<small>引用</small></div>
-          <div>
-            <div class="paper-title">MPF: Aligning and Debiasing Language Models post Deployment via Multi-Perspective Fusion</div>
-            <span class="meta">IJCNLP-AACL 2025 Findings · 共同一作。另为 ICML 2025 Actionable Interpretability workshop poster。</span>
-          </div>
-        </a>
-      </section>
-
-      <section id="clai">
-        <p class="kicker">2023.09– · 远程</p>
-        <h2>长期人工智能中心研究伙伴</h2>
-        <p>中科院自动化所曾毅组，在北京。本人一直远程参与。AGILE Index 核心成员。2024 年版评估 14 国；2025 年版评估 40 国，4 个支柱、17 个维度、43 项指标。两版都在 arXiv 的 CoRR（cs.CY）。2024 年报告获《中国日报》、CCTV 报道。</p>
-        <p class="papers-label">论文</p>
-        <a class="paper" href="https://arxiv.org/abs/2507.11546">
-          <div class="cites">*<small>合并</small></div>
-          <div>
-            <div class="paper-title">AI Governance InternationaL Evaluation Index (AGILE Index) 2025</div>
-            <span class="meta">arXiv:2507.11546，CoRR（cs.CY）· 40 国 · 共同作者。Scholar 没有单独计数，2024 年版带星号的 29 可能包含这一版。</span>
-          </div>
-        </a>
-        <a class="paper" href="https://arxiv.org/abs/2502.15859">
-          <div class="cites">29<small>引用</small></div>
-          <div>
-            <div class="paper-title">AI Governance InternationaL Evaluation Index (AGILE Index) 2024</div>
-            <span class="meta">arXiv:2502.15859，CoRR（cs.CY）· 14 国 · 核心成员。Scholar 的 29 带星号，可能把 2025 年版并了进去。</span>
-          </div>
-        </a>
-        <a class="paper" href="https://doi.org/10.1007/978-3-032-11814-1_5">
-          <div class="cites">0<small>引用</small></div>
-          <div>
-            <div class="paper-title">Rethinking the Red Lines Against AI Existential Risks</div>
-            <span class="meta">《The Artificial Intelligence Revolution》，Springer，2026，第 109–128 页 · 与曾毅共同一作</span>
-          </div>
-        </a>
-      </section>
-
-      <section id="icbc">
-        <p class="kicker">2021.08–2021.12 · 伦敦</p>
-        <h2>中国工商银行（伦敦）· IT 研究实习生</h2>
-        <p>研究全球法人实体识别系统、风险发现机制与银行信息技术策略。</p>
-      </section>
-
-      <section id="education">
-        <p class="kicker">教育</p>
-        <div class="role">
-          <div class="when">2019–2023<br>牛津</div>
-          <div>
-            <h3>牛津大学数学与哲学</h3>
-            <p>MMathPhil，Distinction，2022–2023。BA，2019–2022。Corpus Christi 学院。学院奖学金（2019–2020）。</p>
-          </div>
-        </div>
-        <p class="papers-label">牛津论文，2023，独作</p>
-        <a class="paper" href="https://philarchive.org/rec/GUAIAI">
-          <div class="cites">0<small>引用</small></div>
-          <div>
-            <div class="paper-title">Is AI intelligent because of its instrumental rationality?</div>
-            <span class="meta">MMathPhil 哲学毕业论文 · 独作</span>
-          </div>
-        </a>
-        <a class="paper" href="https://philarchive.org/rec/GUAIMR-2">
-          <div class="cites">0<small>引用</small></div>
-          <div>
-            <div class="paper-title">Is moral relativism a good explanation of the existence of widespread moral disagreement?</div>
-            <span class="meta">牛津扩展论文 · 独作</span>
-          </div>
-        </a>
-        <a class="paper" href="https://philarchive.org/rec/GUAACA-4">
-          <div class="cites">0<small>引用</small></div>
-          <div>
-            <div class="paper-title">Are current AIs moral agents?</div>
-            <span class="meta">牛津扩展论文 · 独作</span>
-          </div>
-        </a>
-        <div class="role">
-          <div class="when">2018</div>
-          <div>
-            <h3>英国物理奥林匹克一轮 Top Gold</h3>
-            <p>BPhO Round 1，高中。Top Gold 是一轮的最高奖项。</p>
-          </div>
-        </div>
-      </section>
-    </main>
   </div>
-
-  <footer class="colophon">
-    <div class="footer-inner">
-      中文、粤语、英文（IELTS 8，2018）。日语，JLPT N3。
-      引用数取自 Google Scholar，2026 年 12 月 3 日。Scholar 上 MPF 目前记在 ICML 2025 workshop，正式出版是 IJCNLP-AACL 2025 Findings。
-    </div>
-  </footer>
 </body>
 </html>

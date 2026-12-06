@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -51,242 +51,220 @@
     </div>
   </nav>
 
-  <header class="hero-band">
-    <div class="hero-inner">
-      <div class="hero-grid">
+  <div class="wrap">
+    <div class="layout">
+      <aside class="identity">
         <img class="portrait" src="portrait.jpg" alt="关心 Xin Guan">
-        <div>
-          <p class="zh-name">关心</p>
-          <h1>Xin Guan</h1>
-          <p class="lede">Independent researcher. I build an auditable physical agent harness: a process has to be expressible, auditable, and communicable.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="entitle/en/">Read Manuscript</a>
-            <a class="btn btn-secondary" href="cv-en.html">View CV</a>
-          </div>
-          <ul class="links">
-            <li><a href="https://scholar.google.com/citations?user=2NPHPwgAAAAJ&hl=en">Google Scholar</a></li>
-            <li><a href="https://orcid.org/0000-0003-1670-4937">ORCID 0000-0003-1670-4937</a></li>
-            <li><a href="https://philpeople.org/profiles/xin-guan">PhilPeople</a></li>
-            <li><a href="https://github.com/GuanXin-PsylensAi">GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/xin-guan-90476b1ba/">LinkedIn</a></li>
-            <li><a href="mailto:garguan2001@outlook.com">garguan2001@outlook.com</a></li>
-          </ul>
+        <p class="zh-name">关心</p>
+        <h1>Xin Guan</h1>
+        <p class="lede">Independent researcher. I build an auditable physical agent harness: a process has to be expressible, auditable, and communicable.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="entitle/en/">Read Manuscript</a>
+          <a class="btn btn-secondary" href="cv-en.html">CV</a>
         </div>
-      </div>
-
-      <div class="stats">
-        <div class="stats-left">
+        <ul class="links">
+          <li><a href="https://scholar.google.com/citations?user=2NPHPwgAAAAJ&hl=en">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0000-0003-1670-4937">ORCID 0000-0003-1670-4937</a></li>
+          <li><a href="https://philpeople.org/profiles/xin-guan">PhilPeople</a></li>
+          <li><a href="https://github.com/GuanXin-PsylensAi">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/xin-guan-90476b1ba/">LinkedIn</a></li>
+          <li><a href="mailto:garguan2001@outlook.com">garguan2001@outlook.com</a></li>
+        </ul>
+        <div class="stats">
           <span class="stats-kicker">Citations</span>
           <strong>313 citations · h-index 7 · i10 5</strong>
+          <span>Google Scholar, 3 December 2026. All citations are since 2021.</span>
         </div>
-        <span class="stats-meta">Google Scholar, 3 December 2026. All citations are since 2021.</span>
-      </div>
+      </aside>
+
+      <main>
+        <section>
+          <p class="kicker">2026.11– · Shenzhen / Foshan / Guangzhou</p>
+          <h2>Independent researcher</h2>
+          <p>The current focus is <a href="entitle/en/"><em>What It Means for Us to Entitle AI Superintelligence</em></a> (<a href="https://philpapers.org/rec/GUAWIM-2">PhilPapers</a>), a research draft from November 2026. It asks what it means for us when artificial intelligence is given the title of superintelligence: how intelligence is attributed, and by what standard a system is entitled to that name.</p>
+          <p>On the technical side, I am continuing research on an auditable physical agent harness: a process has to be expressible, auditable, and communicable. I am on the Senior Program Committee for AAAI-27 AIA.</p>
+        </section>
+
+        <section>
+          <p class="kicker">2026.03–2026.11 · Shenzhen headquarters</p>
+          <h2>AvantRobotics, an Autel subsidiary</h2>
+          <p>I was a foundational agent researcher in the foundational-model group at AvantRobotics, Autel’s subsidiary. I sat at the Shenzhen headquarters. The Autel contract ended in the last few days of October 2026. I led a team of about eight. The work was a harness and a benchmark for UAV autonomy, autonomous driving, and inspection: which capability was being tested, at what level, and a runtime that used the same environment interface in simulation and on the vehicle.</p>
+          <p>The benchmark scored 17 capabilities from L1 to L4 against a business-variable tree of about 410 nodes. Inspection data behind it was about 20,000 images and 90,000 annotations. A config agent generated 1,000+ simulation scenes for UAV testing. An in-house high-speed reasoning model plus simnorm-harness (based on simplified NormCode) ran SWE-bench Verified: 500 tasks, 44% on the official score, to serve the inspection agent.</p>
+          <p>Avant needed RSI, mainly to improve R&amp;D efficiency. I designed the RSI Index: whether a skill is used on a real task, can finish the work itself, and is better than last time. The score is the average of Adoption × Autonomy × Improvement across research, development, and FDE. It scores inspection and response.</p>
+          <p class="papers-label">Cited work</p>
+          <a class="paper" href="https://arxiv.org/abs/2610.14647">
+            <div class="cites">0<small>cited</small></div>
+            <div>
+              <div class="paper-title">Can Synthetic UAV Benchmarks Be Trusted? Real-Synthetic Validation for UAV Model Selection</div>
+              <span class="meta">arXiv 2026 · corresponding author</span>
+            </div>
+          </a>
+        </section>
+
+        <section>
+          <p class="kicker">2025.08–2026.03 · Guangzhou</p>
+          <h2>Founder, <a href="https://psylensai.cn/">Psylens.AI</a></h2>
+          <p>Designed NormCode, a semi-formal language that isolates each step’s inputs so an LLM workflow can be audited. The compiler separates probabilistic reasoning from deterministic data flow. The stack includes the runtime, a visual debugger, and deployed workflows. The studio, 广州心境智科技工作室, was resident at the Guangdong-Hong Kong-Macao youth innovation base.</p>
+          <p class="papers-label">Cited work</p>
+          <a class="paper" href="https://arxiv.org/abs/2512.10563">
+            <div class="cites">1<small>cited</small></div>
+            <div>
+              <div class="paper-title">NormCode: A Semi-Formal Language for Auditable AI Planning</div>
+              <span class="meta">arXiv 2025 · first author</span>
+            </div>
+          </a>
+          <a class="paper" href="https://arxiv.org/abs/2603.13443">
+            <div class="cites">0<small>cited</small></div>
+            <div>
+              <div class="paper-title">NormCode Canvas: Making LLM Agentic Workflows Development Sustainable via Case-Based Reasoning</div>
+              <span class="meta">arXiv 2026 · first author</span>
+            </div>
+          </a>
+        </section>
+
+        <section>
+          <p class="kicker">2024.05–2025.09 · London</p>
+          <h2>Research engineer, Holistic AI</h2>
+          <p>Safety audits and risk assessment for LLM and agent systems, including work for Unilever, PwC, and Michelin. First author of SAGED, an oral paper at COLING 2025, with collaborators at Stanford, UCL, and UC Berkeley.</p>
+          <p class="papers-label">Cited work</p>
+          <a class="paper" href="https://aclanthology.org/2025.naacl-industry.79/">
+            <div class="cites">107<small>cited</small></div>
+            <div>
+              <div class="paper-title">HyPA-RAG: A Hybrid Parameter Adaptive Retrieval-Augmented Generation System for AI Legal and Policy Applications</div>
+              <span class="meta">NAACL 2025 Industry Track · coauthor</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2024.findings-emnlp.184/">
+            <div class="cites">84<small>cited</small></div>
+            <div>
+              <div class="paper-title">JobFair: A Framework for Benchmarking Gender Hiring Bias in Large Language Models</div>
+              <span class="meta">EMNLP 2024 Findings · coauthor. The paper also lists the Centre for Long-term AI.</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2025.ijcnlp-long.8/">
+            <div class="cites">47<small>cited</small></div>
+            <div>
+              <div class="paper-title">Bias Amplification: Large Language Models as Increasingly Biased Media</div>
+              <span class="meta">IJCNLP-AACL 2025 · coauthor</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2025.coling-main.202/">
+            <div class="cites">19<small>cited</small></div>
+            <div>
+              <div class="paper-title">SAGED: A Holistic Bias-Benchmarking Pipeline for Language Models with Customisable Fairness Calibration</div>
+              <span class="meta">COLING 2025, oral · first author</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2025.findings-naacl.265/">
+            <div class="cites">9<small>cited</small></div>
+            <div>
+              <div class="paper-title">From Text to Emoji: How PEFT-Driven Personality Manipulation Unleashes the Emoji Potential in LLMs</div>
+              <span class="meta">NAACL 2025 Findings · coauthor</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2025.acl-srw.40/">
+            <div class="cites">8<small>cited</small></div>
+            <div>
+              <div class="paper-title">LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries</div>
+              <span class="meta">ACL 2025 Student Research Workshop · coauthor</span>
+            </div>
+          </a>
+          <a class="paper" href="https://arxiv.org/abs/2410.11059">
+            <div class="cites">7<small>cited</small></div>
+            <div>
+              <div class="paper-title">Assessing Bias in Metric Models for LLM Open-Ended Generation Bias Benchmarks</div>
+              <span class="meta">NeurIPS 2024 EvalEval Workshop · coauthor</span>
+            </div>
+          </a>
+          <a class="paper" href="https://aclanthology.org/2025.findings-ijcnlp.1/">
+            <div class="cites">2<small>cited</small></div>
+            <div>
+              <div class="paper-title">MPF: Aligning and Debiasing Language Models post Deployment via Multi-Perspective Fusion</div>
+              <span class="meta">IJCNLP-AACL 2025 Findings · co-first author. Also a poster at the ICML 2025 Actionable Interpretability workshop.</span>
+            </div>
+          </a>
+        </section>
+
+        <section>
+          <p class="kicker">2023.09– · Remote</p>
+          <h2>Research partner, Centre for Long-term AI</h2>
+          <p>Zeng Yi’s group at the Institute of Automation, Chinese Academy of Sciences, in Beijing. I have been a remote research partner throughout. Core member of the AGILE Index. The 2024 index evaluated 14 countries; AGILE Index 2025 evaluates 40 countries, with 4 pillars, 17 dimensions and 43 indicators. Both are on arXiv CoRR (cs.CY). The 2024 report was covered by China Daily and CCTV.</p>
+          <p class="papers-label">Cited work</p>
+          <a class="paper" href="https://arxiv.org/abs/2507.11546">
+            <div class="cites">*<small>merged</small></div>
+            <div>
+              <div class="paper-title">AI Governance InternationaL Evaluation Index (AGILE Index) 2025</div>
+              <span class="meta">arXiv:2507.11546, CoRR (cs.CY) · 40 countries · coauthor. Scholar has no separate count; the starred 29 on the 2024 entry may include this version.</span>
+            </div>
+          </a>
+          <a class="paper" href="https://arxiv.org/abs/2502.15859">
+            <div class="cites">29<small>cited</small></div>
+            <div>
+              <div class="paper-title">AI Governance InternationaL Evaluation Index (AGILE Index) 2024</div>
+              <span class="meta">arXiv:2502.15859, CoRR (cs.CY) · 14 countries · core member. Scholar marks 29 with an asterisk, which can mean the 2025 version is merged in.</span>
+            </div>
+          </a>
+          <a class="paper" href="https://doi.org/10.1007/978-3-032-11814-1_5">
+            <div class="cites">0<small>cited</small></div>
+            <div>
+              <div class="paper-title">Rethinking the Red Lines Against AI Existential Risks</div>
+              <span class="meta">In The Artificial Intelligence Revolution: Challenges and Opportunities, Springer, 2026, pp. 109–128 · equal contribution with Yi Zeng. Earlier version on PhilArchive.</span>
+            </div>
+          </a>
+        </section>
+
+        <section>
+          <p class="kicker">2021.08–2021.12 · London</p>
+          <h2>IT research intern, ICBC (London)</h2>
+          <p>Research on the global legal-entity identifier system, risk discovery, and the bank’s information-technology strategy.</p>
+        </section>
+
+        <section>
+          <p class="kicker">Education</p>
+          <div class="role">
+            <div class="when">2019–2023<br>Oxford</div>
+            <div>
+              <h3>Mathematics and Philosophy, University of Oxford</h3>
+              <p>MMathPhil, Distinction, 2022–2023. BA, 2019–2022. Corpus Christi College, scholarship 2019–2020.</p>
+            </div>
+          </div>
+          <p class="papers-label">Oxford essays, 2023, sole author</p>
+          <a class="paper" href="https://philarchive.org/rec/GUAIAI">
+            <div class="cites">0<small>cited</small></div>
+            <div>
+              <div class="paper-title">Is AI intelligent because of its instrumental rationality?</div>
+              <span class="meta">MMathPhil thesis, Philosophy Part C · sole author</span>
+            </div>
+          </a>
+          <a class="paper" href="https://philarchive.org/rec/GUAIMR-2">
+            <div class="cites">0<small>cited</small></div>
+            <div>
+              <div class="paper-title">Is moral relativism a good explanation of the existence of widespread moral disagreement?</div>
+              <span class="meta">Oxford extended essay · sole author</span>
+            </div>
+          </a>
+          <a class="paper" href="https://philarchive.org/rec/GUAACA-4">
+            <div class="cites">0<small>cited</small></div>
+            <div>
+              <div class="paper-title">Are current AIs moral agents?</div>
+              <span class="meta">Oxford extended essay · sole author</span>
+            </div>
+          </a>
+          <div class="role">
+            <div class="when">2018</div>
+            <div>
+              <h3>BPhO Round 1, Top Gold</h3>
+              <p>British Physics Olympiad, in high school. Top Gold is the highest award on Round 1.</p>
+            </div>
+          </div>
+        </section>
+
+        <footer class="colophon">
+          Chinese, Cantonese, English (IELTS 8, 2018). Japanese, JLPT N3.
+          Citation counts are from Google Scholar on 3 December 2026. Scholar files MPF under an ICML 2025 workshop; the proceedings paper is Findings of IJCNLP-AACL 2025.
+        </footer>
+      </main>
     </div>
-  </header>
-
-  <div class="page-body">
-    <aside class="section-rail" aria-label="Sections">
-      <p class="rail-title">Index</p>
-      <ul>
-        <li><a href="#independent">Independent</a></li>
-        <li><a href="#avant">AvantRobotics</a></li>
-        <li><a href="#psylens">Psylens.AI</a></li>
-        <li><a href="#holistic">Holistic AI</a></li>
-        <li><a href="#clai">Centre for Long-term AI</a></li>
-        <li><a href="#icbc">ICBC (London)</a></li>
-        <li><a href="#education">Education</a></li>
-      </ul>
-    </aside>
-
-    <main>
-      <section id="independent" class="featured">
-        <p class="kicker">2026.11– · Shenzhen / Foshan / Guangzhou</p>
-        <h2>Independent researcher</h2>
-        <p>The current focus is <a href="entitle/en/"><em>What It Means for Us to Entitle AI Superintelligence</em></a> (<a href="https://philpapers.org/rec/GUAWIM-2">PhilPapers</a>), a research draft from November 2026. It asks what it means for us when artificial intelligence is given the title of superintelligence: how intelligence is attributed, and by what standard a system is entitled to that name.</p>
-        <p>On the technical side, I am continuing research on an auditable physical agent harness: a process has to be expressible, auditable, and communicable. I am on the Senior Program Committee for AAAI-27 AIA.</p>
-      </section>
-
-      <section id="avant">
-        <p class="kicker">2026.03–2026.11 · Shenzhen headquarters</p>
-        <h2>AvantRobotics, an Autel subsidiary</h2>
-        <p>I was a foundational agent researcher in the foundational-model group at AvantRobotics, Autel’s subsidiary. I sat at the Shenzhen headquarters. The Autel contract ended in the last few days of October 2026. I led a team of about eight. The work was a harness and a benchmark for UAV autonomy, autonomous driving, and inspection: which capability was being tested, at what level, and a runtime that used the same environment interface in simulation and on the vehicle.</p>
-        <p>The benchmark scored 17 capabilities from L1 to L4 against a business-variable tree of about 410 nodes. Inspection data behind it was about 20,000 images and 90,000 annotations. A config agent generated 1,000+ simulation scenes for UAV testing. An in-house high-speed reasoning model plus simnorm-harness (based on simplified NormCode) ran SWE-bench Verified: 500 tasks, 44% on the official score, to serve the inspection agent.</p>
-        <p>Avant needed RSI, mainly to improve R&amp;D efficiency. I designed the RSI Index: whether a skill is used on a real task, can finish the work itself, and is better than last time. The score is the average of Adoption × Autonomy × Improvement across research, development, and FDE. It scores inspection and response.</p>
-        <p class="papers-label">Cited work</p>
-        <a class="paper" href="https://arxiv.org/abs/2610.14647">
-          <div class="cites">0<small>cited</small></div>
-          <div>
-            <div class="paper-title">Can Synthetic UAV Benchmarks Be Trusted? Real-Synthetic Validation for UAV Model Selection</div>
-            <span class="meta">arXiv 2026 · corresponding author</span>
-          </div>
-        </a>
-      </section>
-
-      <section id="psylens">
-        <p class="kicker">2025.08–2026.03 · Guangzhou</p>
-        <h2>Founder, <a href="https://psylensai.cn/">Psylens.AI</a></h2>
-        <p>Designed NormCode, a semi-formal language that isolates each step’s inputs so an LLM workflow can be audited. The compiler separates probabilistic reasoning from deterministic data flow. The stack includes the runtime, a visual debugger, and deployed workflows. The studio, 广州心境智科技工作室, was resident at the Guangdong-Hong Kong-Macao youth innovation base.</p>
-        <p class="papers-label">Cited work</p>
-        <a class="paper" href="https://arxiv.org/abs/2512.10563">
-          <div class="cites">1<small>cited</small></div>
-          <div>
-            <div class="paper-title">NormCode: A Semi-Formal Language for Auditable AI Planning</div>
-            <span class="meta">arXiv 2025 · first author</span>
-          </div>
-        </a>
-        <a class="paper" href="https://arxiv.org/abs/2603.13443">
-          <div class="cites">0<small>cited</small></div>
-          <div>
-            <div class="paper-title">NormCode Canvas: Making LLM Agentic Workflows Development Sustainable via Case-Based Reasoning</div>
-            <span class="meta">arXiv 2026 · first author</span>
-          </div>
-        </a>
-      </section>
-
-      <section id="holistic">
-        <p class="kicker">2024.05–2025.09 · London</p>
-        <h2>Research engineer, Holistic AI</h2>
-        <p>Safety audits and risk assessment for LLM and agent systems, including work for Unilever, PwC, and Michelin. First author of SAGED, an oral paper at COLING 2025, with collaborators at Stanford, UCL, and UC Berkeley.</p>
-        <p class="papers-label">Cited work</p>
-        <a class="paper" href="https://aclanthology.org/2025.naacl-industry.79/">
-          <div class="cites">107<small>cited</small></div>
-          <div>
-            <div class="paper-title">HyPA-RAG: A Hybrid Parameter Adaptive Retrieval-Augmented Generation System for AI Legal and Policy Applications</div>
-            <span class="meta">NAACL 2025 Industry Track · coauthor</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2024.findings-emnlp.184/">
-          <div class="cites">84<small>cited</small></div>
-          <div>
-            <div class="paper-title">JobFair: A Framework for Benchmarking Gender Hiring Bias in Large Language Models</div>
-            <span class="meta">EMNLP 2024 Findings · coauthor. The paper also lists the Centre for Long-term AI.</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2025.ijcnlp-long.8/">
-          <div class="cites">47<small>cited</small></div>
-          <div>
-            <div class="paper-title">Bias Amplification: Large Language Models as Increasingly Biased Media</div>
-            <span class="meta">IJCNLP-AACL 2025 · coauthor</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2025.coling-main.202/">
-          <div class="cites">19<small>cited</small></div>
-          <div>
-            <div class="paper-title">SAGED: A Holistic Bias-Benchmarking Pipeline for Language Models with Customisable Fairness Calibration</div>
-            <span class="meta">COLING 2025, oral · first author</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2025.findings-naacl.265/">
-          <div class="cites">9<small>cited</small></div>
-          <div>
-            <div class="paper-title">From Text to Emoji: How PEFT-Driven Personality Manipulation Unleashes the Emoji Potential in LLMs</div>
-            <span class="meta">NAACL 2025 Findings · coauthor</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2025.acl-srw.40/">
-          <div class="cites">8<small>cited</small></div>
-          <div>
-            <div class="paper-title">LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries</div>
-            <span class="meta">ACL 2025 Student Research Workshop · coauthor</span>
-          </div>
-        </a>
-        <a class="paper" href="https://arxiv.org/abs/2410.11059">
-          <div class="cites">7<small>cited</small></div>
-          <div>
-            <div class="paper-title">Assessing Bias in Metric Models for LLM Open-Ended Generation Bias Benchmarks</div>
-            <span class="meta">NeurIPS 2024 EvalEval Workshop · coauthor</span>
-          </div>
-        </a>
-        <a class="paper" href="https://aclanthology.org/2025.findings-ijcnlp.1/">
-          <div class="cites">2<small>cited</small></div>
-          <div>
-            <div class="paper-title">MPF: Aligning and Debiasing Language Models post Deployment via Multi-Perspective Fusion</div>
-            <span class="meta">IJCNLP-AACL 2025 Findings · co-first author. Also a poster at the ICML 2025 Actionable Interpretability workshop.</span>
-          </div>
-        </a>
-      </section>
-
-      <section id="clai">
-        <p class="kicker">2023.09– · Remote</p>
-        <h2>Research partner, Centre for Long-term AI</h2>
-        <p>Zeng Yi’s group at the Institute of Automation, Chinese Academy of Sciences, in Beijing. I have been a remote research partner throughout. Core member of the AGILE Index. The 2024 index evaluated 14 countries; AGILE Index 2025 evaluates 40 countries, with 4 pillars, 17 dimensions and 43 indicators. Both are on arXiv CoRR (cs.CY). The 2024 report was covered by China Daily and CCTV.</p>
-        <p class="papers-label">Cited work</p>
-        <a class="paper" href="https://arxiv.org/abs/2507.11546">
-          <div class="cites">*<small>merged</small></div>
-          <div>
-            <div class="paper-title">AI Governance InternationaL Evaluation Index (AGILE Index) 2025</div>
-            <span class="meta">arXiv:2507.11546, CoRR (cs.CY) · 40 countries · coauthor. Scholar has no separate count; the starred 29 on the 2024 entry may include this version.</span>
-          </div>
-        </a>
-        <a class="paper" href="https://arxiv.org/abs/2502.15859">
-          <div class="cites">29<small>cited</small></div>
-          <div>
-            <div class="paper-title">AI Governance InternationaL Evaluation Index (AGILE Index) 2024</div>
-            <span class="meta">arXiv:2502.15859, CoRR (cs.CY) · 14 countries · core member. Scholar marks 29 with an asterisk, which can mean the 2025 version is merged in.</span>
-          </div>
-        </a>
-        <a class="paper" href="https://doi.org/10.1007/978-3-032-11814-1_5">
-          <div class="cites">0<small>cited</small></div>
-          <div>
-            <div class="paper-title">Rethinking the Red Lines Against AI Existential Risks</div>
-            <span class="meta">In The Artificial Intelligence Revolution: Challenges and Opportunities, Springer, 2026, pp. 109–128 · equal contribution with Yi Zeng. Earlier version on PhilArchive.</span>
-          </div>
-        </a>
-      </section>
-
-      <section id="icbc">
-        <p class="kicker">2021.08–2021.12 · London</p>
-        <h2>IT research intern, ICBC (London)</h2>
-        <p>Research on the global legal-entity identifier system, risk discovery, and the bank’s information-technology strategy.</p>
-      </section>
-
-      <section id="education">
-        <p class="kicker">Education</p>
-        <div class="role">
-          <div class="when">2019–2023<br>Oxford</div>
-          <div>
-            <h3>Mathematics and Philosophy, University of Oxford</h3>
-            <p>MMathPhil, Distinction, 2022–2023. BA, 2019–2022. Corpus Christi College, scholarship 2019–2020.</p>
-          </div>
-        </div>
-        <p class="papers-label">Oxford essays, 2023, sole author</p>
-        <a class="paper" href="https://philarchive.org/rec/GUAIAI">
-          <div class="cites">0<small>cited</small></div>
-          <div>
-            <div class="paper-title">Is AI intelligent because of its instrumental rationality?</div>
-            <span class="meta">MMathPhil thesis, Philosophy Part C · sole author</span>
-          </div>
-        </a>
-        <a class="paper" href="https://philarchive.org/rec/GUAIMR-2">
-          <div class="cites">0<small>cited</small></div>
-          <div>
-            <div class="paper-title">Is moral relativism a good explanation of the existence of widespread moral disagreement?</div>
-            <span class="meta">Oxford extended essay · sole author</span>
-          </div>
-        </a>
-        <a class="paper" href="https://philarchive.org/rec/GUAACA-4">
-          <div class="cites">0<small>cited</small></div>
-          <div>
-            <div class="paper-title">Are current AIs moral agents?</div>
-            <span class="meta">Oxford extended essay · sole author</span>
-          </div>
-        </a>
-        <div class="role">
-          <div class="when">2018</div>
-          <div>
-            <h3>BPhO Round 1, Top Gold</h3>
-            <p>British Physics Olympiad, in high school. Top Gold is the highest award on Round 1.</p>
-          </div>
-        </div>
-      </section>
-    </main>
   </div>
-
-  <footer class="colophon">
-    <div class="footer-inner">
-      Chinese, Cantonese, English (IELTS 8, 2018). Japanese, JLPT N3.
-      Citation counts are from Google Scholar on 3 December 2026. Scholar files MPF under an ICML 2025 workshop; the proceedings paper is Findings of IJCNLP-AACL 2025.
-    </div>
-  </footer>
 </body>
 </html>
