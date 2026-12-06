@@ -9,13 +9,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=3">
+  <link rel="stylesheet" href="site.css?v=4">
 </head>
 <body>
   <nav class="site-nav" aria-label="主导航">
     <div class="nav-inner">
       <a class="nav-brand" href="zh.html">
-        <img src="favicon.svg" alt="">
+        <img src="favicon.svg?v=2" alt="">
         <span>关心</span>
         <span class="nav-loc">深圳 / 佛山 / 广州</span>
       </a>
@@ -60,14 +60,53 @@
       </aside>
 
       <main>
-        <section>
+        <section id="overview" class="summary-section">
+          <p class="kicker">概览</p>
+          <p class="summary-lead">牛津数学与哲学背景，长期围绕可审计智能体 Harness、大模型安全评测与全球 AI 治理展开工作——从半形式规划语言与无人机自主评测运行时，到智能归因与“超级智能”称号的哲学基础。</p>
+          <ul class="highlights">
+            <li>
+              <span class="hl-kicker">系统与工程</span>
+              <span class="hl-title">NormCode 与物理智能体运行时</span>
+              <span class="hl-desc">Psylens.AI 创始人；曾带约 8 人团队于 AvantRobotics（Autel）搭建评测与运行时；simnorm-harness 在 SWE-bench Verified 达 44%，无人机仿真 1000+ 场景。</span>
+            </li>
+            <li>
+              <span class="hl-kicker">论文与学术服务</span>
+              <span class="hl-title">313 次引用 · h-index 7 · AAAI-27 SPC</span>
+              <span class="hl-desc">COLING 2025 口头报告一作（SAGED），另发表于 NAACL、EMNLP、IJCNLP-AACL 与 Springer；任 AAAI-27 AIA Senior Program Committee。</span>
+            </li>
+            <li>
+              <span class="hl-kicker">治理与写作</span>
+              <span class="hl-title">AGILE Index 与当前研究文稿</span>
+              <span class="hl-desc">中科院长期人工智能中心 AGILE Index 核心成员（14 国→40 国）；撰写《“超级智能”之名：这对我们意味着什么？》（2026 年 11 月）。</span>
+            </li>
+            <li>
+              <span class="hl-kicker">教育背景</span>
+              <span class="hl-title">牛津大学数学与哲学（MMathPhil）</span>
+              <span class="hl-desc">Distinction（2019–2023），Corpus Christi 学院奖学金；英国物理奥林匹克（BPhO）一轮 Top Gold。</span>
+            </li>
+          </ul>
+          <nav class="page-toc" aria-label="页面目录">
+            <span class="toc-heading">目录</span>
+            <ul class="toc-list">
+              <li><a href="#independent">独立研究者 <span>2026.11–</span></a></li>
+              <li><a href="#avantrobotics">AvantRobotics <span>2026</span></a></li>
+              <li><a href="#psylens">Psylens.AI <span>2025–26</span></a></li>
+              <li><a href="#holistic">Holistic AI <span>2024–25</span></a></li>
+              <li><a href="#clai">长期人工智能中心 <span>2023–</span></a></li>
+              <li><a href="#icbc">工商银行（伦敦）<span>2021</span></a></li>
+              <li><a href="#education">教育背景 <span>2019–23</span></a></li>
+            </ul>
+          </nav>
+        </section>
+
+        <section id="independent">
           <p class="kicker">2026.11– · 深圳 / 佛山 / 广州</p>
           <h2>独立研究者</h2>
           <p>当前关注点是 <a href="entitle/cn/">《“超级智能”之名：这对我们意味着什么？》</a>（<a href="https://philpapers.org/rec/GUAWIM-2">PhilPapers</a>），2026 年 11 月。问题是：把人工智能称作超级智能，对我们意味着什么；智能如何被归因，一个系统凭什么获得这个称号。</p>
           <p>技术上在继续研究可审计的物理智能体 Harness：过程要能被表达、审计和沟通。并任 AAAI-27 AIA Senior Program Committee。</p>
         </section>
 
-        <section>
+        <section id="avantrobotics">
           <p class="kicker">2026.03–2026.11 · 深圳总部</p>
           <h2>AvantRobotics，Autel 子公司</h2>
           <p>在基础大模型部任基础智能体研究员，注册名深圳市道和通泰机器人有限公司。本人在深圳总部。与 Autel 的合同在 2026 年 10 月最后几天结束。带领约 8 人，从 0 搭建无人机、自动驾驶与自动巡检的评测和运行时：测哪项能力、到哪一级，仿真与真机共用同一套环境接口。</p>
@@ -83,7 +122,7 @@
           </a>
         </section>
 
-        <section>
+        <section id="psylens">
           <p class="kicker">2025.08–2026.03 · 广州</p>
           <h2><a href="https://psylensai.cn/">Psylens.AI</a> 创始人</h2>
           <p>广州心境智科技工作室，入驻粤港澳青创基地。设计 NormCode，一种把每一步输入隔离开的半形式语言，使大模型工作流可以被审计。编译器把概率推理和确定性数据流分开。包括运行时、可视化调试和已部署的工作流。</p>
@@ -104,7 +143,7 @@
           </a>
         </section>
 
-        <section>
+        <section id="holistic">
           <p class="kicker">2024.05–2025.09 · 伦敦</p>
           <h2>Holistic AI 研究工程师</h2>
           <p>为大模型与智能体系统做安全审计和风险评估，客户包括联合利华、普华永道、米其林等。SAGED 一作，COLING 2025 口头报告，合作者来自 Stanford、UCL 和 UC Berkeley。</p>
@@ -167,7 +206,7 @@
           </a>
         </section>
 
-        <section>
+        <section id="clai">
           <p class="kicker">2023.09– · 远程</p>
           <h2>长期人工智能中心研究伙伴</h2>
           <p>中科院自动化所曾毅组，在北京。本人一直远程参与。AGILE Index 核心成员。2024 年版评估 14 国；2025 年版评估 40 国，4 个支柱、17 个维度、43 项指标。两版都在 arXiv 的 CoRR（cs.CY）。2024 年报告获《中国日报》、CCTV 报道。</p>
@@ -195,13 +234,13 @@
           </a>
         </section>
 
-        <section>
+        <section id="icbc">
           <p class="kicker">2021.08–2021.12 · 伦敦</p>
           <h2>中国工商银行（伦敦）· IT 研究实习生</h2>
           <p>研究全球法人实体识别系统、风险发现机制与银行信息技术策略。</p>
         </section>
 
-        <section>
+        <section id="education">
           <p class="kicker">教育</p>
           <div class="role">
             <div class="when">2019–2023<br>牛津</div>

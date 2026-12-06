@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="site.css?v=3">
+  <link rel="stylesheet" href="site.css?v=4">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -34,7 +34,7 @@
   <nav class="site-nav" aria-label="Primary">
     <div class="nav-inner">
       <a class="nav-brand" href="index.html">
-        <img src="favicon.svg" alt="">
+        <img src="favicon.svg?v=2" alt="">
         <span>Xin Guan</span>
         <span class="nav-loc">Shenzhen / Foshan / Guangzhou</span>
       </a>
@@ -78,14 +78,53 @@
       </aside>
 
       <main>
-        <section>
+        <section id="overview" class="summary-section">
+          <p class="kicker">Overview</p>
+          <p class="summary-lead">Oxford Mathematics and Philosophy graduate working across auditable agent harnesses, AI safety evaluation, and global AI governance—from semi-formal planning languages and UAV autonomy benchmarks to philosophical foundations of intelligence attribution.</p>
+          <ul class="highlights">
+            <li>
+              <span class="hl-kicker">Systems &amp; Harness</span>
+              <span class="hl-title">NormCode &amp; Physical Agent Runtime</span>
+              <span class="hl-desc">Founder of Psylens.AI; led ~8-person team at AvantRobotics (Autel); 44% SWE-bench Verified (simnorm-harness), 1,000+ UAV scenes.</span>
+            </li>
+            <li>
+              <span class="hl-kicker">Publications &amp; Service</span>
+              <span class="hl-title">313 Citations · h-index 7 · AAAI-27 SPC</span>
+              <span class="hl-desc">COLING 2025 Oral (first author, SAGED), NAACL, EMNLP, IJCNLP-AACL, and Springer; Senior Program Committee for AAAI-27 AIA.</span>
+            </li>
+            <li>
+              <span class="hl-kicker">Governance &amp; Writing</span>
+              <span class="hl-title">AGILE Index &amp; Current Manuscript</span>
+              <span class="hl-desc">Core member of CAS AGILE Index (14→40 countries); drafting <em>What It Means for Us to Entitle AI Superintelligence</em> (Nov 2026).</span>
+            </li>
+            <li>
+              <span class="hl-kicker">Education</span>
+              <span class="hl-title">University of Oxford, MMathPhil</span>
+              <span class="hl-desc">Distinction (2019–2023), Corpus Christi College scholar; BPhO Round 1 Top Gold.</span>
+            </li>
+          </ul>
+          <nav class="page-toc" aria-label="Contents">
+            <span class="toc-heading">Contents</span>
+            <ul class="toc-list">
+              <li><a href="#independent">Independent Researcher <span>2026.11–</span></a></li>
+              <li><a href="#avantrobotics">AvantRobotics <span>2026</span></a></li>
+              <li><a href="#psylens">Psylens.AI <span>2025–26</span></a></li>
+              <li><a href="#holistic">Holistic AI <span>2024–25</span></a></li>
+              <li><a href="#clai">Centre for Long-term AI <span>2023–</span></a></li>
+              <li><a href="#icbc">ICBC (London) <span>2021</span></a></li>
+              <li><a href="#education">Education <span>2019–23</span></a></li>
+            </ul>
+          </nav>
+        </section>
+
+        <section id="independent">
           <p class="kicker">2026.11– · Shenzhen / Foshan / Guangzhou</p>
           <h2>Independent researcher</h2>
           <p>The current focus is <a href="entitle/en/"><em>What It Means for Us to Entitle AI Superintelligence</em></a> (<a href="https://philpapers.org/rec/GUAWIM-2">PhilPapers</a>), a research draft from November 2026. It asks what it means for us when artificial intelligence is given the title of superintelligence: how intelligence is attributed, and by what standard a system is entitled to that name.</p>
           <p>On the technical side, I am continuing research on an auditable physical agent harness: a process has to be expressible, auditable, and communicable. I am on the Senior Program Committee for AAAI-27 AIA.</p>
         </section>
 
-        <section>
+        <section id="avantrobotics">
           <p class="kicker">2026.03–2026.11 · Shenzhen headquarters</p>
           <h2>AvantRobotics, an Autel subsidiary</h2>
           <p>I was a foundational agent researcher in the foundational-model group at AvantRobotics, Autel’s subsidiary. I sat at the Shenzhen headquarters. The Autel contract ended in the last few days of October 2026. I led a team of about eight. The work was a harness and a benchmark for UAV autonomy, autonomous driving, and inspection: which capability was being tested, at what level, and a runtime that used the same environment interface in simulation and on the vehicle.</p>
@@ -101,7 +140,7 @@
           </a>
         </section>
 
-        <section>
+        <section id="psylens">
           <p class="kicker">2025.08–2026.03 · Guangzhou</p>
           <h2>Founder, <a href="https://psylensai.cn/">Psylens.AI</a></h2>
           <p>Designed NormCode, a semi-formal language that isolates each step’s inputs so an LLM workflow can be audited. The compiler separates probabilistic reasoning from deterministic data flow. The stack includes the runtime, a visual debugger, and deployed workflows. The studio, 广州心境智科技工作室, was resident at the Guangdong-Hong Kong-Macao youth innovation base.</p>
@@ -122,7 +161,7 @@
           </a>
         </section>
 
-        <section>
+        <section id="holistic">
           <p class="kicker">2024.05–2025.09 · London</p>
           <h2>Research engineer, Holistic AI</h2>
           <p>Safety audits and risk assessment for LLM and agent systems, including work for Unilever, PwC, and Michelin. First author of SAGED, an oral paper at COLING 2025, with collaborators at Stanford, UCL, and UC Berkeley.</p>
@@ -185,7 +224,7 @@
           </a>
         </section>
 
-        <section>
+        <section id="clai">
           <p class="kicker">2023.09– · Remote</p>
           <h2>Research partner, Centre for Long-term AI</h2>
           <p>Zeng Yi’s group at the Institute of Automation, Chinese Academy of Sciences, in Beijing. I have been a remote research partner throughout. Core member of the AGILE Index. The 2024 index evaluated 14 countries; AGILE Index 2025 evaluates 40 countries, with 4 pillars, 17 dimensions and 43 indicators. Both are on arXiv CoRR (cs.CY). The 2024 report was covered by China Daily and CCTV.</p>
@@ -213,13 +252,13 @@
           </a>
         </section>
 
-        <section>
+        <section id="icbc">
           <p class="kicker">2021.08–2021.12 · London</p>
           <h2>IT research intern, ICBC (London)</h2>
           <p>Research on the global legal-entity identifier system, risk discovery, and the bank’s information-technology strategy.</p>
         </section>
 
-        <section>
+        <section id="education">
           <p class="kicker">Education</p>
           <div class="role">
             <div class="when">2019–2023<br>Oxford</div>
