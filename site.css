@@ -808,8 +808,9 @@ body.cv .dates {
   white-space: nowrap;
 }
 
-body.cv ul { margin: 4px 0 0; padding-left: 1.1em; }
+body.cv ul, body.cv ol { margin: 4px 0 0; padding-left: 1.2em; }
 body.cv li { margin: 2px 0; color: #1c1916; }
+body.cv ol li { margin: 6px 0; }
 
 body.cv .pub {
   display: grid;
@@ -850,7 +851,7 @@ body.cv .sum a { color: var(--accent-deep); }
 @media print {
   body.cv.resume { font-size: 14.5px; line-height: 1.36; }
   body.cv .cv-note { margin-top: 4px; }
-  .topbar, .cv-download, .site-nav { display: none; }
+  body.cv .topbar-nav, .cv-download, .site-nav { display: none; }
   .layout { display: block; }
   .identity { position: static; }
   a { color: inherit; text-decoration: none; }
@@ -858,5 +859,5 @@ body.cv .sum a { color: var(--accent-deep); }
   body.cv .wrap { padding: 0; max-width: none; }
   body.cv .job { grid-template-columns: 1fr auto; }
   body.cv .dates { white-space: nowrap; }
-  body.cv .job, body.cv .pub, body.cv .cv-paper, body.cv .cv-block { break-inside: avoid; }
+  body.cv .job, body.cv .pub, body.cv .cv-paper, body.cv .cv-block, body.cv ol li { break-inside: avoid; }
 }
